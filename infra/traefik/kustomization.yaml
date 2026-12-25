@@ -4,3 +4,4 @@ kind: Kustomization
 resources:
   - lan-only.yaml
   - secure-headers.yaml
+  - traefik-config.yaml
