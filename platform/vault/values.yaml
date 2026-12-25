@@ -13,3 +13,6 @@ server:
 
   ingress:
     enabled: false
+  injector:
+    enabled: true
+    replicas: 1
